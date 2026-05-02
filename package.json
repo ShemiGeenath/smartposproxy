@@ -1,0 +1,7 @@
+{
+  "name": "smartpos-proxy",
+  "version": "1.0.0",
+  "dependencies": {
+    "mongodb": "^5.9.0"
+  }
+}
